@@ -1,0 +1,2 @@
+main ('benchmarks/db-compat/src/bin/fts_compare/functional.rs', 'run_one', 721, 'benchmarks/db-compat/src/bin/fts_compare/db.rs', 'from', 44, 'method:f19687bc26a0e9b137c4242370e9e8ab', 3)
+post ('benchmarks/db-compat/src/bin/fts_compare/functional.rs', 'run_one', 721, 'benchmarks/db-compat/src/bin/fts_compare/db.rs', 'from', 50, 'method:60300b8117185bedb06c01f99621b854', 3)

@@ -1,0 +1,22 @@
+plugins 1171456 9.52 [48811, 2914, 8079] edgegroup 508.47 con%,balanced%,integrated% 1.4 6.99 13.99 newDB 1089536 initial free 0
+node kinds [('module', 151), ('const', 81), ('function', 70), ('use', 26)]
+table indexes 548864 body 73728 path 24576
+sync median,peak rss,peak state 0.115 24716 9758414
+writes 1547411.0 1579046 1294336
+small 1068477.5 798526 1294336
+benchmarks 8904704 7.93 [62271, 3565, 3345] edgegroup 341.59 con%,balanced%,integrated% 1.56 38.27 41.86 newDB 5496832 initial free 0
+node kinds [('use', 514), ('function', 416), ('module', 357), ('field', 313)]
+table indexes 4120576 body 811008 path 114688
+sync median,peak rss,peak state 0.274 40764 18410993
+writes 12209550.5 8907782 9396224
+small 2913393.5 2507457 9396224
+core 58933248 10.67 [242524, 5242, 3104] edgegroup 324.92 con%,balanced%,integrated% 7.94 49.78 51.86 newDB 29597696 initial free 0
+node kinds [('method', 2565), ('function', 2058), ('field', 1622), ('use', 1223)]
+table indexes 25575424 body 5341184 path 368640
+sync median,peak rss,peak state 1.9300000000000002 113068 75096181
+writes 62193691.0 11019290 61562880
+small 3315488.0 2326702 61562880
+stdlib 83951616 7.38 [131792, 3289, 2473] edgegroup 318.84 con%,balanced%,integrated% 13.04 41.43 44.6 newDB 49168384 initial free 33
+node kinds [('method', 11252), ('use', 4279), ('function', 3910), ('class', 2522)]
+table indexes 31170560 body 9609216 path 655360
+sync median,peak rss,peak state 1.166 97596 94636687

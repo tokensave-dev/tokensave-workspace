@@ -1,0 +1,312 @@
+Isolated fixtures and measurements in <scratch>
+tokensave 8.0.0-rc.6
+de68c6237ddb41bbe52045ab50e65992c522c49579e3dafd66f8c2242e38db7b  tokensave
+plugins 244331 [0.114, 24256, 0, 3279649, 1173009] 78235
+benchmarks 6146211 [0.591, 37072, 0, 14935511, 8906260] 78235
+core 43721493 [2.533, 125960, 0, 75449041, 58934798] 78235
+plugins claude-code/native/tests/cli.rs 9893 [402, 145, 1069, 1, 95, 0]
+plugins 0 [0.117, 21608, 0, 1312620, 1312617] [402, 145, 1069, 1, 95, 0]
+plugins 1 [0.127, 24164, 0, 2865441, 2865441] [403, 145, 1069, 1, 96, 0]
+plugins 2 [0.115, 24516, 0, 4327889, 4327889] [402, 145, 1069, 1, 95, 1]
+plugins 3 [0.115, 24412, 0, 5790337, 5790337] [403, 145, 1069, 1, 96, 6]
+plugins 4 [0.139, 24428, 0, 7244569, 7244569] [402, 145, 1069, 1, 95, 4]
+plugins 5 [0.115, 24192, 0, 8715233, 8715233] [403, 145, 1069, 1, 96, 1]
+plugins 6 [0.139, 24288, 0, 9750222, 9750161] [402, 145, 1069, 1, 95, 0]
+plugins 7 [0.114, 24604, 0, 9750222, 9750161] [403, 145, 1069, 1, 96, 1]
+plugins 8 [0.138, 23948, 0, 9750222, 9750161] [402, 145, 1069, 1, 95, 7]
+plugins 9 [0.116, 24524, 0, 9750222, 9750161] [403, 145, 1069, 1, 96, 6]
+plugins 10 [0.149, 24316, 0, 9750222, 9750161] [402, 145, 1069, 1, 95, 4]
+plugins 11 [0.115, 24656, 0, 9750222, 9750161] [403, 145, 1069, 1, 96, 4]
+plugins 12 [0.14, 24836, 0, 9758416, 9758353] [402, 145, 1069, 1, 95, 2]
+benchmarks benchmarks/db-compat/src/bin/fts_compare/functional.rs 32956 [2498, 2662, 19132, 279, 648, 0]
+benchmarks 0 [0.127, 23696, 0, 9045868, 9045868] [2498, 2662, 19132, 279, 648, 0]
+benchmarks 1 [0.222, 39608, 0, 17302651, 17302588] [2499, 2662, 19132, 279, 649, 0]
+benchmarks 2 [0.187, 40388, 0, 17581179, 17581116] [2498, 2662, 19132, 279, 648, 27]
+benchmarks 3 [0.187, 40864, 0, 17589395, 17589332] [2499, 2662, 19132, 279, 649, 23]
+benchmarks 4 [0.187, 40448, 0, 17589395, 17589332] [2498, 2662, 19132, 279, 648, 21]
+benchmarks 5 [0.186, 40032, 0, 17704419, 17704356] [2499, 2662, 19132, 279, 649, 14]
+benchmarks 6 [0.187, 40092, 0, 18328835, 18328772] [2498, 2662, 19132, 279, 648, 15]
+benchmarks 7 [0.198, 40508, 0, 18328835, 18328772] [2499, 2662, 19132, 279, 649, 10]
+benchmarks 8 [0.198, 40484, 0, 18328835, 18328772] [2498, 2662, 19132, 279, 648, 9]
+benchmarks 9 [0.188, 40764, 0, 18328835, 18328772] [2499, 2662, 19132, 279, 649, 4]
+benchmarks 10 [0.187, 40304, 0, 18328835, 18328772] [2498, 2662, 19132, 279, 648, 25]
+benchmarks 11 [0.187, 40752, 0, 18410995, 18410932] [2499, 2662, 19132, 279, 649, 20]
+benchmarks 12 [0.197, 40372, 0, 18410995, 18410932] [2498, 2662, 19132, 279, 648, 19]
+core src/tokensave/indexing.rs 190869 [11242, 18985, 122246, 13834, 4623, 0]
+core 0 [0.188, 28872, 0, 59156566, 59156566] [11242, 18985, 122246, 13834, 4623, 0]
+core 1 [1.35, 113392, 0, 72503549, 72503486] [11243, 18985, 122246, 13834, 4624, 0]
+core 2 [1.333, 110204, 0, 74326133, 74326070] [11242, 18985, 122246, 13834, 4623, 20]
+core 3 [1.424, 108008, 0, 74326133, 74326070] [11243, 18985, 122246, 13834, 4624, 1]
+core 4 [1.569, 109420, 0, 74358901, 74358838] [11242, 18985, 122246, 13834, 4623, 0]
+core 5 [1.804, 110460, 0, 74784885, 74784822] [11243, 18985, 122246, 13834, 4624, 48]
+core 6 [1.803, 109712, 0, 74784885, 74784822] [11242, 18985, 122246, 13834, 4623, 39]
+core 7 [1.73, 111580, 0, 75006069, 75006006] [11243, 18985, 122246, 13834, 4624, 71]
+core 8 [1.665, 109764, 0, 75006069, 75006006] [11242, 18985, 122246, 13834, 4623, 52]
+core 9 [1.566, 111152, 0, 75006069, 75006006] [11243, 18985, 122246, 13834, 4624, 102]
+core 10 [1.65, 112532, 0, 75096181, 75096118] [11242, 18985, 122246, 13834, 4623, 117]
+core 11 [1.656, 111556, 0, 75096181, 75096118] [11243, 18985, 122246, 13834, 4624, 97]
+core 12 [1.728, 110488, 0, 75096181, 75096118] [11242, 18985, 122246, 13834, 4623, 125]
+plugins 63 count: 1
+
+tests/claude-code/test_plugin.py:73-76: test_manifest_has_valid_name_and_version (method) — def test_manifest_has_valid_name_and_version(self)
+
+plugins [9.684, 14.087, 15.179] 0 []
+benchmarks 100 count: 10 (truncated: more matches exist; raise `limit` to see them)
+
+scripts/agent-bench/fixtures/inventory/inventory/stock.py:11-13: __init__ (method) — def __init__(se
+benchmarks [10.239, 17.691, 19.642] 0 []
+core 100 count: 1
+
+src/extraction/cuda_extractor.rs:33-60: blank_kernel_launches (method) — fn blank_kernel_launches(source: &str) -> String
+
+core [10.411, 16.39, 25.244] 33 ['extensions', 'extract', 'extract_docstring', 'extract_function_signature', 'language_name', 'visit_children']
+plugins 0 107652 141246 1277952 1638
+plugins 1 2206866 1513318 1277952 1638
+plugins 2 2181868 1505106 1277952 1638
+plugins 3 1518666 1488670 1294336 1638
+plugins 4 1534676 1505102 1294336 1638
+plugins 5 1551559 1521538 1294336 1638
+plugins 6 2067220 1521534 1294336 1638
+plugins 7 1535082 1505102 1294336 1638
+plugins 8 2296764 1579046 1294336 1638
+plugins 9 2157602 1472301 1294336 1638
+plugins 10 1788692 1521534 1294336 1638
+plugins 11 2206874 1513322 1294336 1638
+plugins 12 1542892 1513318 1294336 1638
+benchmarks 0 108279 141249 9306112 1641
+benchmarks 1 12488464 8283368 9306112 1641
+benchmarks 2 12438820 8283368 9306112 1641
+benchmarks 3 11767384 8907784 9306112 1641
+benchmarks 4 11709588 8907784 9306112 1641
+benchmarks 5 11677104 8850272 9306112 1641
+benchmarks 6 11725972 8907784 9306112 1641
+benchmarks 7 12586824 8324448 9347072 1641
+benchmarks 8 13029444 8250504 9396224 1641
+benchmarks 9 12504896 8299800 9396224 1641
+benchmarks 10 12619268 8258720 9396224 1641
+benchmarks 11 12701712 8275152 9396224 1641
+benchmarks 12 12496284 8324448 9396224 1641
+core 0 198676 231619 61562880 1635
+core 1 62111803 10912482 61562880 1635
+core 2 62193489 10969994 61562880 1635
+core 3 62415624 11019290 61562880 1635
+core 4 62168817 10937130 61562880 1635
+core 5 62243146 10879618 61562880 1635
+core 6 62333094 11002858 61562880 1635
+core 7 62341488 10920698 61562880 1635
+core 8 62070127 10756378 61562880 1635
+core 9 62440198 11003037 61562880 1635
+core 10 62144208 10879618 61562880 1635
+core 11 62193944 10920698 61562880 1635
+core 12 62136140 10961778 61562880 1635
+plugins claude-code/native/src/constants.rs 1279
+plugins 0 107651 141250 1294336 1638
+plugins 1 770100 798526 1294336 1638
+plugins 2 900470 699934 1294336 1638
+plugins 3 696140 724582 1294336 1638
+plugins 4 1105414 749230 1294336 1638
+benchmarks examples/bench_extract.rs 1042
+benchmarks 0 108279 141249 9396224 1641
+benchmarks 1 3537124 2507461 9396224 1641
+benchmarks 2 3085450 2260977 9396224 1641
+benchmarks 3 2749804 2203465 9396224 1641
+benchmarks 4 2904994 2178821 9396224 1641
+core tests/build_constants_test.rs 1041
+core 0 198669 231619 61562880 1635
+core 1 3635469 2252759 61562880 1635
+core 2 3577998 2326703 61562880 1635
+core 3 2954845 2014491 61562880 1635
+core 4 3052955 2088435 61562880 1635
+libpython3.14-minimal:amd64	3.14.4-1ubuntu0.2
+libpython3.14-stdlib:amd64	3.14.4-1ubuntu0.2
+047f490e33fbd07d0cd062be455dafbd7b0c79c6c3b2658c4d7d4289a124d9f7  -
+stdlib 11437549 [6.229, 208968, 0, 102340512, 83953168] 78235
+stdlib pydoc_data/topics.py 581422 [25527, 33941, 136949, 15321, 15162, 33]
+stdlib 0 [0.595, 39264, 0, 84092776, 84092776] [25527, 33941, 136949, 15321, 15162, 33]
+stdlib 1 [1.001, 92112, 0, 84799352, 84799352] [25528, 33941, 136949, 15321, 15163, 28]
+stdlib 2 [0.929, 91296, 0, 85243016, 85243016] [25527, 33941, 136949, 15321, 15162, 28]
+stdlib 3 [0.914, 91008, 0, 85711328, 85711328] [25528, 33941, 136949, 15321, 15163, 28]
+stdlib 4 [0.998, 97764, 0, 90443744, 90443744] [25527, 33941, 136949, 15321, 15162, 269]
+stdlib 5 [0.926, 90828, 0, 90920272, 90920272] [25528, 33941, 136949, 15321, 15163, 269]
+stdlib 6 [1.027, 90740, 0, 91322856, 91322856] [25527, 33941, 136949, 15321, 15162, 269]
+stdlib 7 [0.936, 90576, 0, 91782952, 91782952] [25528, 33941, 136949, 15321, 15163, 269]
+stdlib 8 [1.096, 93376, 0, 94636687, 94636624] [25527, 33941, 136949, 15321, 15162, 271]
+stdlib 9 [0.913, 91420, 0, 94636687, 94636624] [25528, 33941, 136949, 15321, 15163, 271]
+stdlib 10 [0.913, 91184, 0, 94636687, 94636624] [25527, 33941, 136949, 15321, 15162, 271]
+stdlib 11 [0.913, 94280, 0, 94636687, 94636624] [25528, 33941, 136949, 15321, 15163, 276]
+stdlib 12 [1.001, 90976, 0, 94636687, 94636624] [25527, 33941, 136949, 15321, 15162, 276]
+stdlib 100 count: 3
+
+multiprocessing/connection.py:146-148: _check_writable (method) — def _check_writable(self)
+_pyio.py:1651-1653: _checkWritable (method) — def _checkWritable(sel
+stdlib [9.36, 15.89, 26.369] 60 ['__enter__', '__init__', '__new__', '__repr__', '_path_isabs', 'decorator', 'hardlink_to', 'recv_handle']
+plugins db 1171456 code 24 122999 [('.md', 13), ('.rs', 4), ('.js', 4), ('.toml', 2), ('.py', 1)]
+counts [('nodes', 402), ('edges', 145), ('unresolved_refs', 1069), ('ambiguous_calls', 1), ('executable_body_fts', 95), ('vectors', 0), ('read_cache', 0), ('node_fingerprints', 0), ('trait_dispatch_callers', 0)]
+refs (472, 507, 282) sets (1,)
+pages (8192,) (44,) 360448
+Counter({'nodes': 327680, 'unresolved_refs': 319488, 'other': 229376, 'executable_body_fts': 131072, 'edges': 73728, 'nodes_fts': 65536, 'ambiguous_calls': 24576}) unused 509536
+model 253952 con 32768
+mapping 81920
+post (158,) (4,) [(49152, 'executable_body_fts_data'), (16384, 'nodes_fts_data'), (16384, 'nodes'), (8192, 'idx_unresolved_refs_file_path'), (0, 'vectors')]
+edges 0 0
+unresolved_refs 0 0
+ambiguous_calls 0 0
+executable_body_fts 0 0
+plugins raw/zstd/lz4 [48618, 26533, 32783]
+main nodes 0
+main executable_body_fts 0
+main ambiguous_calls,json_each(candidate_node_ids) 0
+main integrity ('ok',)
+post nodes 0
+post executable_body_fts 0
+post ambiguous_calls,json_each(candidate_node_ids) 0
+post integrity ('ok',)
+leaf [13.029, 39.641, 85.462]
+leaf [23.29, 53.355, 130.616]
+inbound [9.312, 14.967, 26.76]
+inbound [17.704, 33.807, 49.252]
+benchmarks db 8904704 code 143 1122866 [('.py', 47), ('.rs', 44), ('.md', 43), ('.toml', 6), ('.sh', 2), ('.ts', 1)]
+counts [('nodes', 2498), ('edges', 2662), ('unresolved_refs', 19132), ('ambiguous_calls', 279), ('executable_body_fts', 648), ('vectors', 0), ('read_cache', 0), ('node_fingerprints', 0), ('trait_dispatch_callers', 0)]
+refs (5058, 11721, 1822) sets (29,)
+pages (8192,) (291,) 2383872
+Counter({'unresolved_refs': 4669440, 'nodes': 1597440, 'executable_body_fts': 1064960, 'edges': 909312, 'other': 286720, 'nodes_fts': 253952, 'ambiguous_calls': 122880}) unused 749199
+model 1974272 con 98304
+mapping 319488
+post (1147,) (13,) [(106496, 'idx_unresolved_refs_from_node_id'), (57344, 'idx_unresolved_refs_reference_name'), (49152, 'executable_body_fts_data'), (32768, 'edges'), (16384, 'unresolved_refs')]
+edges 1 1
+unresolved_refs 0 0
+ambiguous_calls 0 0
+executable_body_fts 0 0
+benchmarks raw/zstd/lz4 [626226, 252012, 334205]
+main nodes 0
+main executable_body_fts 0
+main ambiguous_calls,json_each(candidate_node_ids) 0
+main integrity ('ok',)
+post nodes 0
+post executable_body_fts 0
+post ambiguous_calls,json_each(candidate_node_ids) 0
+post integrity ('ok',)
+leaf [17.144, 80.962, 410.305]
+leaf [29.289, 121.289, 666.28]
+inbound [10.841, 23.565, 46.219]
+inbound [19.415, 36.502, 71.567]
+core db 58933248 code 243 5523344 [('.rs', 226), ('.md', 8), ('.cs', 3), ('.toml', 2), ('.slim', 2), ('.py', 1)]
+counts [('nodes', 11242), ('edges', 18985), ('unresolved_refs', 122246), ('ambiguous_calls', 13834), ('executable_body_fts', 4623), ('vectors', 0), ('read_cache', 0), ('node_fingerprints', 0), ('trait_dispatch_callers', 66)]
+refs (19440, 68795, 4126) sets (87,)
+pages (8192,) (2046,) 16760832
+Counter({'unresolved_refs': 29966336, 'ambiguous_calls': 7168000, 'nodes': 7110656, 'executable_body_fts': 6864896, 'edges': 6168576, 'nodes_fts': 1343488, 'other': 311296}) unused 2720376
+model 12738560 con 2859008
+mapping 1228800
+post (7515,) (94,) [(393216, 'idx_unresolved_refs_from_node_id'), (344064, 'ambiguous_calls'), (335872, 'idx_unresolved_refs_reference_name'), (172032, 'nodes_fts_data'), (106496, 'idx_edges_target_kind')]
+edges 0 0
+unresolved_refs 0 0
+ambiguous_calls 0 0
+executable_body_fts 0 0
+core raw/zstd/lz4 [4340263, 1776711, 2344042]
+main nodes 0
+main executable_body_fts 0
+main ambiguous_calls,json_each(candidate_node_ids) 0
+main integrity ('ok',)
+post nodes 0
+post executable_body_fts 0
+post ambiguous_calls,json_each(candidate_node_ids) 0
+post integrity ('ok',)
+leaf [23.549, 133.969, 2045.21]
+leaf [35.159, 174.371, 2294.439]
+inbound [14.975, 36.057, 110.136]
+inbound [22.001, 47.275, 132.619]
+stdlib db 83951616 code 637 11379064 [('.py', 637)]
+counts [('nodes', 25527), ('edges', 33941), ('unresolved_refs', 136949), ('ambiguous_calls', 15321), ('executable_body_fts', 15162), ('vectors', 0), ('read_cache', 0), ('node_fingerprints', 0), ('trait_dispatch_callers', 0)]
+refs (29996, 92995, 16280) sets (830,)
+pages (8192,) (2520,) 20643840
+Counter({'unresolved_refs': 28401664, 'nodes': 14786560, 'ambiguous_calls': 13541376, 'executable_body_fts': 12935168, 'edges': 10821632, 'nodes_fts': 2859008, 'other': 335872}) unused 4000098
+model 15319040 con 3252224
+mapping 2662400
+post (10477,) (276,) [(8192, 'idx_nodes_qualified_name'), (8192, 'idx_nodes_kind'), (8192, 'idx_nodes_file_path_start_line'), (8192, 'idx_nodes_file_path'), (0, 'vectors')]
+edges 0 0
+unresolved_refs 0 0
+ambiguous_calls 0 0
+executable_body_fts 0 0
+stdlib raw/zstd/lz4 [7664773, 3649427, 4707887]
+main nodes 0
+main executable_body_fts 0
+main ambiguous_calls,json_each(candidate_node_ids) 0
+main integrity ('ok',)
+post nodes 0
+post executable_body_fts 0
+post ambiguous_calls,json_each(candidate_node_ids) 0
+post integrity ('ok',)
+leaf [21.143, 80.356, 426.109]
+leaf [34.642, 99.413, 319.136]
+inbound [16.401, 41.458, 84.2]
+inbound [26.987, 57.296, 116.184]
+plugins 1171456 9.52 [48811, 2914, 8079] edgegroup 508.47 con%,balanced%,integrated% 1.4 6.99 13.99 newDB 1089536 initial free 0
+node kinds [('module', 151), ('const', 81), ('function', 70), ('use', 26)]
+table indexes 548864 body 73728 path 24576
+sync median,peak rss,peak state 0.1215 24836 9758416
+writes 1927956.0 1579046 1294336
+small 835285.0 798526 1294336
+benchmarks 8904704 7.93 [62271, 3565, 3345] edgegroup 341.59 con%,balanced%,integrated% 1.56 38.27 41.86 newDB 5496832 initial free 0
+node kinds [('use', 514), ('function', 416), ('module', 357), ('field', 313)]
+table indexes 4120576 body 811008 path 114688
+sync median,peak rss,peak state 0.187 40864 18410995
+writes 12492374.0 8907784 9396224
+small 2995222.0 2507461 9396224
+core 58933248 10.67 [242524, 5242, 3104] edgegroup 324.92 con%,balanced%,integrated% 7.94 49.78 51.86 newDB 29597696 initial free 0
+node kinds [('method', 2565), ('function', 2058), ('field', 1622), ('use', 1223)]
+table indexes 25575424 body 5341184 path 368640
+sync median,peak rss,peak state 1.653 113392 75096181
+writes 62193716.5 11019290 61562880
+small 3315476.5 2326703 61562880
+stdlib 83951616 7.38 [131792, 3289, 2473] edgegroup 318.84 con%,balanced%,integrated% 13.04 41.43 44.6 newDB 49168384 initial free 33
+node kinds [('method', 11252), ('use', 4279), ('function', 3910), ('class', 2522)]
+table indexes 31170560 body 9609216 path 655360
+sync median,peak rss,peak state 0.9325000000000001 97764 94636687
+plugins control 1171456 0.0 ('ok',)
+rowid drift (0,)
+plugins conservative 1155072 1.4 ('ok',)
+rowid drift (0,)
+plugins balanced 1089536 6.99 ('ok',)
+rowid drift (0,)
+r 1069 e 145 a 1 sets 1 names 472 paths 27 ids 402
+benchmarks control 8863744 0.46 ('ok',)
+rowid drift (0,)
+benchmarks conservative 8724480 2.02 ('ok',)
+rowid drift (0,)
+benchmarks balanced 5447680 38.82 ('ok',)
+rowid drift (0,)
+r 19132 e 2662 a 279 sets 29 names 5058 paths 244 ids 2498
+core control 57851904 1.83 ('ok',)
+rowid drift (0,)
+core conservative 53624832 9.01 ('ok',)
+rowid drift (0,)
+core balanced 29212672 50.43 ('ok',)
+rowid drift (0,)
+r 122246 e 18985 a 13834 sets 87 names 19440 paths 253 ids 11242
+stdlib control 82534400 1.69 ('ok',)
+rowid drift (0,)
+stdlib conservative 71925760 14.32 ('ok',)
+rowid drift (0,)
+stdlib balanced 48185344 42.6 ('ok',)
+rowid drift (0,)
+r 136949 e 33941 a 15321 sets 830 names 29996 paths 637 ids 25527
+plugins roundtrip OK
+leaf [[6.48, 19.968, 65.127], [7.954, 23.497, 86.698]]
+inbound [[4.289, 10.434, 22.771], [4.685, 10.893, 20.976]]
+file [[9.742, 36.028, 69.886], [9.477, 35.568, 67.167]]
+benchmarks roundtrip OK
+leaf [[14.48, 105.544, 491.773], [16.699, 122.193, 598.164]]
+inbound [[6.452, 25.865, 51.876], [7.148, 26.892, 54.134]]
+file [[11.705, 46.64, 75.226], [11.522, 46.184, 78.104]]
+core roundtrip OK
+leaf [[18.983, 171.464, 1874.23], [24.558, 246.748, 2178.726]]
+inbound [[9.015, 31.265, 103.351], [7.871, 26.925, 85.237]]
+file [[73.628, 251.166, 458.189], [73.228, 270.307, 474.116]]
+stdlib roundtrip OK
+leaf [[15.82, 77.262, 369.119], [24.382, 108.442, 513.259]]
+inbound [[11.549, 31.107, 68.491], [13.882, 35.376, 80.274]]
+file [[60.708, 459.237, 735.198], [61.272, 460.374, 796.685]]
+plugins 244331 [0.209, 23640, 0, 3279649, 1173009] 78235
+benchmarks 6146211 [0.78, 36836, 0, 14935513, 8906260] 78235
+core 43721493 [2.858, 130404, 0, 75449043, 58934798] 78235
+[('method:f19687bc26a0e9b137c4242370e9e8ab',)]

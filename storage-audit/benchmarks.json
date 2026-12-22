@@ -1,0 +1,893 @@
+{
+ "initial": {
+  "ambiguous_calls": [
+   65536,
+   54917,
+   8957,
+   0
+  ],
+  "edges": [
+   278528,
+   251918,
+   12896,
+   0
+  ],
+  "executable_body_fts_config": [
+   8192,
+   11,
+   8170,
+   0
+  ],
+  "executable_body_fts_content": [
+   811008,
+   679222,
+   126561,
+   11
+  ],
+  "executable_body_fts_data": [
+   229376,
+   217219,
+   11069,
+   0
+  ],
+  "executable_body_fts_docsize": [
+   8192,
+   4019,
+   1052,
+   0
+  ],
+  "executable_body_fts_idx": [
+   8192,
+   577,
+   7445,
+   0
+  ],
+  "files": [
+   49152,
+   33777,
+   14042,
+   0
+  ],
+  "idx_ambiguous_calls_file": [
+   24576,
+   9954,
+   13753,
+   0
+  ],
+  "idx_edges_kind": [
+   49152,
+   26822,
+   14276,
+   0
+  ],
+  "idx_edges_source_kind": [
+   155648,
+   137322,
+   10116,
+   0
+  ],
+  "idx_edges_target_kind": [
+   155648,
+   135623,
+   11815,
+   0
+  ],
+  "idx_edges_unique": [
+   270336,
+   253323,
+   8635,
+   0
+  ],
+  "idx_memory_code_areas_path": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_memory_decisions_created_at": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_node_fingerprints_ast": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_node_fingerprints_size": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_nodes_file_path": [
+   114688,
+   95445,
+   11585,
+   0
+  ],
+  "idx_nodes_file_path_start_line": [
+   122880,
+   100767,
+   14443,
+   0
+  ],
+  "idx_nodes_kind": [
+   49152,
+   26605,
+   14985,
+   0
+  ],
+  "idx_nodes_lower_name": [
+   73728,
+   52089,
+   14038,
+   0
+  ],
+  "idx_nodes_name": [
+   73728,
+   52089,
+   14038,
+   0
+  ],
+  "idx_nodes_parent_id": [
+   131072,
+   99243,
+   24147,
+   0
+  ],
+  "idx_nodes_qualified_name": [
+   163840,
+   143617,
+   12472,
+   0
+  ],
+  "idx_read_cache_session": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_trait_dispatch_callers_concrete": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_unresolved_refs_file_path": [
+   802816,
+   735048,
+   9200,
+   0
+  ],
+  "idx_unresolved_refs_from_node_id": [
+   933888,
+   868399,
+   6729,
+   0
+  ],
+  "idx_unresolved_refs_reference_leaf": [
+   303104,
+   213963,
+   31302,
+   0
+  ],
+  "idx_unresolved_refs_reference_name": [
+   409600,
+   338538,
+   12935,
+   0
+  ],
+  "memory_code_areas": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "memory_decisions": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "memory_decisions_fts_config": [
+   8192,
+   11,
+   8170,
+   0
+  ],
+  "memory_decisions_fts_data": [
+   8192,
+   13,
+   8163,
+   0
+  ],
+  "memory_decisions_fts_docsize": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "memory_decisions_fts_idx": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "metadata": [
+   8192,
+   1288,
+   6863,
+   0
+  ],
+  "node_fingerprints": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "nodes": [
+   729088,
+   685621,
+   27210,
+   0
+  ],
+  "nodes_fts_config": [
+   8192,
+   11,
+   8170,
+   0
+  ],
+  "nodes_fts_data": [
+   196608,
+   181054,
+   14636,
+   0
+  ],
+  "nodes_fts_docsize": [
+   40960,
+   19985,
+   8544,
+   0
+  ],
+  "nodes_fts_idx": [
+   8192,
+   475,
+   7577,
+   0
+  ],
+  "read_cache": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_autoindex_ambiguous_calls_1": [
+   32768,
+   16859,
+   15025,
+   0
+  ],
+  "sqlite_autoindex_files_1": [
+   24576,
+   12099,
+   11713,
+   0
+  ],
+  "sqlite_autoindex_metadata_1": [
+   8192,
+   202,
+   7958,
+   0
+  ],
+  "sqlite_autoindex_node_fingerprints_1": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_autoindex_nodes_1": [
+   139264,
+   109039,
+   22531,
+   0
+  ],
+  "sqlite_autoindex_read_cache_1": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_autoindex_trait_dispatch_callers_1": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_autoindex_vectors_1": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_schema": [
+   24576,
+   15203,
+   8919,
+   0
+  ],
+  "sqlite_sequence": [
+   8192,
+   30,
+   8146,
+   0
+  ],
+  "trait_dispatch_callers": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "unresolved_refs": [
+   2220032,
+   2091414,
+   23601,
+   0
+  ],
+  "vectors": [
+   8192,
+   0,
+   8184,
+   0
+  ]
+ },
+ "post": {
+  "ambiguous_calls": [
+   73728,
+   54917,
+   17116,
+   0
+  ],
+  "edges": [
+   311296,
+   251918,
+   45587,
+   0
+  ],
+  "executable_body_fts_config": [
+   8192,
+   11,
+   8170,
+   0
+  ],
+  "executable_body_fts_content": [
+   811008,
+   679222,
+   126561,
+   11
+  ],
+  "executable_body_fts_data": [
+   278528,
+   252633,
+   24507,
+   0
+  ],
+  "executable_body_fts_docsize": [
+   8192,
+   4019,
+   1052,
+   0
+  ],
+  "executable_body_fts_idx": [
+   8192,
+   754,
+   7214,
+   0
+  ],
+  "files": [
+   49152,
+   33777,
+   14040,
+   0
+  ],
+  "idx_ambiguous_calls_file": [
+   24576,
+   9971,
+   13736,
+   0
+  ],
+  "idx_edges_kind": [
+   49152,
+   26835,
+   14263,
+   0
+  ],
+  "idx_edges_source_kind": [
+   172032,
+   137335,
+   26463,
+   0
+  ],
+  "idx_edges_target_kind": [
+   163840,
+   135636,
+   19982,
+   0
+  ],
+  "idx_edges_unique": [
+   286720,
+   253336,
+   24982,
+   0
+  ],
+  "idx_memory_code_areas_path": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_memory_decisions_created_at": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_node_fingerprints_ast": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_node_fingerprints_size": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_nodes_file_path": [
+   114688,
+   95446,
+   11584,
+   0
+  ],
+  "idx_nodes_file_path_start_line": [
+   139264,
+   100768,
+   30802,
+   0
+  ],
+  "idx_nodes_kind": [
+   49152,
+   26606,
+   14984,
+   0
+  ],
+  "idx_nodes_lower_name": [
+   73728,
+   52090,
+   14037,
+   0
+  ],
+  "idx_nodes_name": [
+   73728,
+   52090,
+   14037,
+   0
+  ],
+  "idx_nodes_parent_id": [
+   131072,
+   99244,
+   24146,
+   0
+  ],
+  "idx_nodes_qualified_name": [
+   163840,
+   143618,
+   12471,
+   0
+  ],
+  "idx_read_cache_session": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_trait_dispatch_callers_concrete": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "idx_unresolved_refs_file_path": [
+   819200,
+   735822,
+   24786,
+   0
+  ],
+  "idx_unresolved_refs_from_node_id": [
+   1040384,
+   869173,
+   112295,
+   0
+  ],
+  "idx_unresolved_refs_reference_leaf": [
+   303104,
+   214737,
+   30528,
+   0
+  ],
+  "idx_unresolved_refs_reference_name": [
+   466944,
+   339312,
+   69421,
+   0
+  ],
+  "memory_code_areas": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "memory_decisions": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "memory_decisions_fts_config": [
+   8192,
+   11,
+   8170,
+   0
+  ],
+  "memory_decisions_fts_data": [
+   8192,
+   13,
+   8163,
+   0
+  ],
+  "memory_decisions_fts_docsize": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "memory_decisions_fts_idx": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "metadata": [
+   8192,
+   1328,
+   6808,
+   0
+  ],
+  "node_fingerprints": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "nodes": [
+   745472,
+   685621,
+   43561,
+   0
+  ],
+  "nodes_fts_config": [
+   8192,
+   11,
+   8170,
+   0
+  ],
+  "nodes_fts_data": [
+   212992,
+   193791,
+   18060,
+   0
+  ],
+  "nodes_fts_docsize": [
+   49152,
+   19985,
+   16719,
+   0
+  ],
+  "nodes_fts_idx": [
+   8192,
+   562,
+   7436,
+   0
+  ],
+  "read_cache": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_autoindex_ambiguous_calls_1": [
+   32768,
+   16876,
+   15008,
+   0
+  ],
+  "sqlite_autoindex_files_1": [
+   24576,
+   12101,
+   11711,
+   0
+  ],
+  "sqlite_autoindex_metadata_1": [
+   8192,
+   242,
+   7912,
+   0
+  ],
+  "sqlite_autoindex_node_fingerprints_1": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_autoindex_nodes_1": [
+   139264,
+   109040,
+   22530,
+   0
+  ],
+  "sqlite_autoindex_read_cache_1": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_autoindex_trait_dispatch_callers_1": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_autoindex_vectors_1": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "sqlite_schema": [
+   24576,
+   15203,
+   8919,
+   0
+  ],
+  "sqlite_sequence": [
+   8192,
+   31,
+   8145,
+   0
+  ],
+  "trait_dispatch_callers": [
+   8192,
+   0,
+   8184,
+   0
+  ],
+  "unresolved_refs": [
+   2236416,
+   2091414,
+   39166,
+   0
+  ],
+  "vectors": [
+   8192,
+   0,
+   8184,
+   0
+  ]
+ },
+ "projection": {
+  "a": [
+   8192,
+   6610,
+   737,
+   0
+  ],
+  "af": [
+   8192,
+   6072,
+   1275,
+   0
+  ],
+  "cf": [
+   40960,
+   25114,
+   14947,
+   0
+  ],
+  "con": [
+   40960,
+   25652,
+   14409,
+   0
+  ],
+  "e": [
+   73728,
+   48505,
+   11908,
+   0
+  ],
+  "ek": [
+   49152,
+   26822,
+   14276,
+   0
+  ],
+  "es": [
+   57344,
+   34767,
+   14511,
+   0
+  ],
+  "et": [
+   57344,
+   34765,
+   14513,
+   0
+  ],
+  "eu": [
+   73728,
+   49910,
+   15728,
+   0
+  ],
+  "ids": [
+   131072,
+   104171,
+   14294,
+   0
+  ],
+  "names": [
+   229376,
+   188588,
+   15035,
+   0
+  ],
+  "nl": [
+   90112,
+   63462,
+   11346,
+   0
+  ],
+  "paths": [
+   24576,
+   11739,
+   11708,
+   0
+  ],
+  "r": [
+   516096,
+   401986,
+   14823,
+   0
+  ],
+  "rf": [
+   188416,
+   122759,
+   7989,
+   0
+  ],
+  "rn": [
+   204800,
+   133631,
+   13477,
+   0
+  ],
+  "rs": [
+   204800,
+   133730,
+   13378,
+   0
+  ],
+  "sets": [
+   8192,
+   3759,
+   4298,
+   0
+  ],
+  "sqlite_autoindex_ids_1": [
+   139264,
+   109039,
+   22531,
+   0
+  ],
+  "sqlite_autoindex_names_1": [
+   196608,
+   155218,
+   25801,
+   0
+  ],
+  "sqlite_autoindex_paths_1": [
+   24576,
+   12099,
+   11713,
+   0
+  ],
+  "sqlite_autoindex_sets_1": [
+   8192,
+   3787,
+   4299,
+   0
+  ],
+  "sqlite_schema": [
+   8192,
+   1294,
+   6702,
+   0
+  ]
+ },
+ "logical": {
+  "nodes": {
+   "id": 96677,
+   "kind": 14243,
+   "name": 39672,
+   "qualified_name": 130401,
+   "file_path": 83024,
+   "start_line": 5143,
+   "end_line": 5428,
+   "start_column": 2503,
+   "end_column": 3974,
+   "docstring": 17584,
+   "signature": 89230,
+   "visibility": 15929,
+   "is_async": 2498,
+   "branches": 2521,
+   "loops": 2501,
+   "returns": 2499,
+   "max_nesting": 2498,
+   "unsafe_blocks": 2498,
+   "unchecked_calls": 2498,
+   "assertions": 2500,
+   "updated_at": 24980,
+   "attrs_start_line": 5124,
+   "parent_id": 86881,
+   "cognitive_complexity": 2584,
+   "distinct_operators": 2507,
+   "distinct_operands": 3051,
+   "total_operators": 2962,
+   "total_operands": 3171,
+   "search_terms": 10756
+  },
+  "edges": {
+   "id": 9541,
+   "source": 107838,
+   "target": 106139,
+   "kind": 13640,
+   "line": 7319,
+   "resolved_by": 2685
+  },
+  "unresolved_refs": {
+   "id": 84554,
+   "from_node_id": 772867,
+   "reference_name": 242575,
+   "reference_leaf": 118422,
+   "reference_kind": 96299,
+   "line": 50844,
+   "col": 34853,
+   "file_path": 639401
+  },
+  "ambiguous_calls": {
+   "from_node_id": 11319,
+   "reference_name": 3276,
+   "file_path": 8682,
+   "line": 726,
+   "candidate_node_ids": 29245
+  },
+  "executable_body_fts": {
+   "node_id": 26104,
+   "file_path": 22983,
+   "body": 626226
+  }
+ }
+}

@@ -1,0 +1,14 @@
+plugins 63 count: 1
+
+tests/claude-code/test_plugin.py:73-76: test_manifest_has_valid_name_and_version (method) — def test_manifest_has_valid_name_and_version(self)
+
+plugins [9.051, 10.536, 12.81] 0 []
+benchmarks 100 count: 10 (truncated: more matches exist; raise `limit` to see them)
+
+scripts/agent-bench/fixtures/inventory/inventory/stock.py:11-13: __init__ (method) — def __init__(se
+benchmarks [10.048, 16.764, 19.478] 0 []
+core 100 count: 1
+
+src/extraction/cuda_extractor.rs:33-60: blank_kernel_launches (method) — fn blank_kernel_launches(source: &str) -> String
+
+core [8.46, 10.392, 14.573] 33 ['extensions', 'extract', 'extract_docstring', 'extract_function_signature', 'language_name', 'visit_children']

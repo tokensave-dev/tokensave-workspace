@@ -1,0 +1,28 @@
+plugins control 1171456 0.0 ('ok',)
+rowid drift (0,)
+plugins conservative 1155072 1.4 ('ok',)
+rowid drift (0,)
+plugins balanced 1089536 6.99 ('ok',)
+rowid drift (0,)
+r 1069 e 145 a 1 sets 1 names 472 paths 27 ids 402
+benchmarks control 8863744 0.46 ('ok',)
+rowid drift (0,)
+benchmarks conservative 8724480 2.02 ('ok',)
+rowid drift (0,)
+benchmarks balanced 5447680 38.82 ('ok',)
+rowid drift (0,)
+r 19132 e 2662 a 279 sets 29 names 5058 paths 244 ids 2498
+core control 57851904 1.83 ('ok',)
+rowid drift (0,)
+core conservative 53624832 9.01 ('ok',)
+rowid drift (0,)
+core balanced 29212672 50.43 ('ok',)
+rowid drift (0,)
+r 122246 e 18985 a 13834 sets 87 names 19440 paths 253 ids 11242
+stdlib control 82534400 1.69 ('ok',)
+rowid drift (0,)
+stdlib conservative 71925760 14.32 ('ok',)
+rowid drift (0,)
+stdlib balanced 48185344 42.6 ('ok',)
+rowid drift (0,)
+r 136949 e 33941 a 15321 sets 830 names 29996 paths 637 ids 25527
