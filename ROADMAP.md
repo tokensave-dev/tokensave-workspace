@@ -1,5 +1,9 @@
 # Roadmap to TokenSave 8.0.0
 
+> **Historical.** Written on 22 and 23 December 2026, before 8.0.0-rc.9, and not updated since. Some
+> sections were updated after rc.8 was published, others still describe the time before it. See the
+> [releases](https://github.com/tokensave-dev/tokensave-cli/releases) for the current state.
+
 Status as of 2026-12-22, from the open issues and PRs in the `tokensave-dev` organization. The next major release is 8.0.0 stable. The latest candidate is 8.0.0-rc.7 and the current stable release is 7.19.1.
 
 This is a proposed scope. No repository has a milestone for 8.0.0 yet, and items marked **Decision** need a maintainer's call.
@@ -24,7 +28,7 @@ Exit: every item is fixed with a regression test, or explicitly deferred with a 
 | [cli#1440](https://github.com/tokensave-dev/tokensave-cli/issues/1440) | Stop branch-selected literal search from returning text of another commit (fix in MCP) | [mcp#81](https://github.com/tokensave-dev/tokensave-mcp/pull/81) merged |
 | [cli#1441](https://github.com/tokensave-dev/tokensave-cli/issues/1441) | Stop read-only searches from writing fallback state (fix in MCP) | [mcp#81](https://github.com/tokensave-dev/tokensave-mcp/pull/81) merged |
 | [mcp#78](https://github.com/tokensave-dev/tokensave-mcp/issues/78) | Find the Windows `tokensave_init` timeout with default Git exclude handling | Fixes merged in [mcp#82](https://github.com/tokensave-dev/tokensave-mcp/pull/82) and [core#122](https://github.com/tokensave-dev/tokensave-core/pull/122). Rerun the original scenario after both are released |
-| Resolver drift, no issue yet | A call target differed between a fresh index and one restored by edit and undo. Reproduce it in a small fixture, then fix it or report the call as ambiguous. See finding 5 of the storage audit in [workspace#19](https://github.com/tokensave-dev/tokensave-workspace/pull/19) | Fixed: [core#124](https://github.com/tokensave-dev/tokensave-core/pull/124) merged |
+| Resolver drift, no issue yet | A call target differed between a fresh index and one restored by edit and undo. Reproduce it in a small fixture, then fix it or report the call as ambiguous. See the drift finding of the storage audit in [workspace#19](https://github.com/tokensave-dev/tokensave-workspace/pull/19) | Fixed: [core#124](https://github.com/tokensave-dev/tokensave-core/pull/124) merged |
 | Lost rebuild after the schema migration, no issue yet | If the first open could not rebuild (detached or untracked checkout, busy sync lock, reading another branch), the old graph stayed for good | [core#125](https://github.com/tokensave-dev/tokensave-core/pull/125) merged |
 | Sync drift in C#, Swift and Go, no issue yet | After some edits, a sync left missing or stale edges that a full index gets right | [core#126](https://github.com/tokensave-dev/tokensave-core/pull/126) merged |
 | [cli#1501](https://github.com/tokensave-dev/tokensave-cli/issues/1501) | Keep all changelog entries during release preparation | [cli#1505](https://github.com/tokensave-dev/tokensave-cli/pull/1505) merged |

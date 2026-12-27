@@ -1,5 +1,8 @@
 # rc.8 validation
 
+> **Historical.** Written on 22 and 23 December 2026, before 8.0.0-rc.9, and not updated since. See the
+> [releases](https://github.com/tokensave-dev/tokensave-cli/releases) for the current state.
+
 Checks for 8.0.0-rc.8, for ROADMAP Phase 3. Results go in the last section.
 
 ## Release order
