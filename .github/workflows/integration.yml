@@ -1,6 +1,7 @@
 name: Workspace integration
 on:
   pull_request:
+  merge_group:
   push:
     branches: [main]
   workflow_dispatch:
@@ -66,3 +67,17 @@ jobs:
           python3 -m unittest discover -s benchmarks/tests -v
           python3 -m unittest discover -s scripts/resolver-precision -v
           python3 -m unittest discover -s scripts -p 'test_*.py' -v
+
+  workspace-quality-gate:
+    name: Workspace quality gate
+    if: ${{ always() }}
+    needs: [integration, plugin-native, benchmarks]
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Require all integration jobs to succeed
+        env:
+          JOB_RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "Integration job results: $JOB_RESULTS"
+          test "$JOB_RESULTS" = "success success success"
