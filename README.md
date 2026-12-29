@@ -8,10 +8,30 @@ Install Git, Rust 1.100.1 or newer (use the latest stable release and respect co
 
 The current development baseline is Rust 1.100.1 (`20ddd0171`, 2026-11-25). Update the stable toolchain with `rustup update stable` and verify it with `rustc --version`.
 
+### Quick clone (recommended for onboarding)
+
+Use a shallow clone with parallel submodule downloads to reduce initial download size and time:
+
 ```sh
-git clone --recurse-submodules https://github.com/tokensave-dev/tokensave-workspace.git
+git clone --depth 1 --recurse-submodules --shallow-submodules --jobs 8 https://github.com/tokensave-dev/tokensave-workspace.git
 cd tokensave-workspace
-git submodule update --init --recursive
+```
+
+If you have already cloned the workspace but have not initialized all submodules, run the following from the workspace root:
+
+```sh
+git submodule update --init --recursive --depth 1 --jobs 8
+```
+
+Both commands check out the recorded submodule commits, not necessarily the latest commits on `main`. Shallow cloning limits Git history but does not reduce the size of the checked-out files or shrink existing full clones. Git may need additional fetching to reach a recorded commit.
+
+### Full clone (for history and development)
+
+Use this option if you need full Git history for bisecting, reviewing historical changes, or working on older revisions:
+
+```sh
+git clone --recurse-submodules --no-shallow-submodules --jobs 8 https://github.com/tokensave-dev/tokensave-workspace.git
+cd tokensave-workspace
 ```
 
 | Directory | Purpose |
