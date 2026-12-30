@@ -39,6 +39,13 @@ Use the latest stable Rust toolchain for development, compilation, tests and lin
 
 Respect explicit component toolchain pins and CI compatibility checks. If a pin prevents using the latest stable release, report the discrepancy rather than silently changing the pin or using nightly. Keep the workspace README aligned with the verified development baseline.
 
+## Organization-wide pull request reviews
+
+When asked to review pull requests across `tokensave-dev`, enumerate open
+pull requests in every repository in the organization and apply any filters
+the requester specified. Submit reviews through GitHub's built-in pull
+request review feature.
+
 ## Organization-wide GitHub issue label colors
 
 When creating, applying or maintaining issue labels in any `tokensave-dev`
