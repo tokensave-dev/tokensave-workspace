@@ -65,6 +65,12 @@ The Lite grammar submodule pins the source checkout for coordinated development.
 
 We deliberately avoid a top-level Cargo workspace: the component manifests own their profiles, lockfiles and libsql patches. Exact dependency version pins must match local crate versions before integration can succeed.
 
+## Pull request reviews
+
+Start the review from a trusted checkout of this workspace. In Claude Code, ask the `tokensave-pr-reviewer` agent to review a PR, or run `/tokensave-pr-review tokensave-dev/tokensave-core#175`. In Codex, ask for the review with `$tokensave-pr-review` and the PR reference. Both use the [shared review procedure](.claude/skills/tokensave-pr-review/SKILL.md).
+
+The workspace integration workflow emits **Workspace quality gate** on pull requests and merge queue candidates. It requires the integration, native plugin and benchmark jobs to succeed. After the check has reported on GitHub, require it from GitHub Actions in the workspace target branch ruleset. With no merge queue, use strict status checks so the candidate is current with the target branch. Component repositories enforce their own CI checks on their target branches. Agent recommendations are advisory.
+
 ## Contributing
 
 Submodules are checked out at pinned commits, normally in detached HEAD state. Create a branch inside the component before editing, open a PR in that component, and update the workspace pin only after the component commit is available upstream.
