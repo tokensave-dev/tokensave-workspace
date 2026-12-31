@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 env:
-  WORKSPACE_RUST_VERSION: "1.100.1"
+  WORKSPACE_RUST_VERSION: "1.101.0"
 jobs:
   integration:
     runs-on: ubuntu-latest
@@ -20,7 +20,10 @@ jobs:
       - name: Install Rust
         run: rustup toolchain install "$WORKSPACE_RUST_VERSION" --profile minimal
       - name: Check local dependencies
-        run: python3 scripts/check.py --build-cli
+        run: |
+          rustc --version --verbose
+          cargo --version
+          python3 scripts/check.py --build-cli
         env:
           RUSTUP_TOOLCHAIN: ${{ env.WORKSPACE_RUST_VERSION }}
       - name: Plugin contract and real CLI smoke tests
@@ -40,11 +43,15 @@ jobs:
         with:
           submodules: recursive
           persist-credentials: false
+      - name: Install Rust
+        run: rustup toolchain install "$WORKSPACE_RUST_VERSION" --profile minimal
       - name: Native plugin tests (published dependencies)
         working-directory: plugins/claude-code/native
         run: |
-          rustup show active-toolchain || rustup toolchain install
+          rustc --version --verbose
           cargo test --locked
+        env:
+          RUSTUP_TOOLCHAIN: ${{ env.WORKSPACE_RUST_VERSION }}
   benchmarks:
     runs-on: ubuntu-latest
     steps:
@@ -59,6 +66,7 @@ jobs:
         env:
           RUSTUP_TOOLCHAIN: ${{ env.WORKSPACE_RUST_VERSION }}
         run: |
+          rustc --version --verbose
           cargo test --locked --tests --no-default-features --features lite
           cargo run --locked --no-default-features --features lite --bin tokensave-bench -- info
       - name: Benchmark Python infrastructure
@@ -68,10 +76,33 @@ jobs:
           python3 -m unittest discover -s scripts/resolver-precision -v
           python3 -m unittest discover -s scripts -p 'test_*.py' -v
 
+  lite-treesitters:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-15-intel]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Install Rust
+        shell: bash
+        run: rustup toolchain install "$WORKSPACE_RUST_VERSION" --profile minimal --component clippy
+      - name: Check and test the Lite grammar bundle
+        working-directory: lite-treesitters
+        env:
+          RUSTUP_TOOLCHAIN: ${{ env.WORKSPACE_RUST_VERSION }}
+        run: |
+          rustc --version --verbose
+          cargo test
+          cargo clippy --locked --all-targets
+
   workspace-quality-gate:
     name: Workspace quality gate
     if: ${{ always() }}
-    needs: [integration, plugin-native, benchmarks]
+    needs: [integration, plugin-native, benchmarks, lite-treesitters]
     runs-on: ubuntu-latest
     permissions: {}
     steps:
@@ -80,4 +111,4 @@ jobs:
           JOB_RESULTS: ${{ join(needs.*.result, ' ') }}
         run: |
           echo "Integration job results: $JOB_RESULTS"
-          test "$JOB_RESULTS" = "success success success"
+          test "$JOB_RESULTS" = "success success success success"
