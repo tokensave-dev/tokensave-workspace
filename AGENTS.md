@@ -35,7 +35,7 @@ Once the fixtures pass and the benchmark run succeeds, describe support in terms
 
 ## Rust toolchain
 
-Use the latest stable Rust toolchain for development, compilation, tests and linting. Verify the installed version with `rustc --version` before running Rust checks and update with `rustup update stable` when necessary. The current documented development baseline is Rust 1.100.1.
+Use the latest stable Rust toolchain for development, compilation, tests and linting. Verify the installed version with `rustc --version` before running Rust checks and update with `rustup update stable` when necessary. The current documented development baseline is Rust 1.101.0.
 
 Respect explicit component toolchain pins and CI compatibility checks. If a pin prevents using the latest stable release, report the discrepancy rather than silently changing the pin or using nightly. Keep the workspace README aligned with the verified development baseline.
 

@@ -4,9 +4,9 @@ Optional development and integration checkout for the TokenSave ecosystem. Each 
 
 ## Getting started
 
-Install Git, Rust 1.100.1 or newer (use the latest stable release and respect component toolchain files), Python 3 and the native build prerequisites documented by each component.
+Install Git, Rust 1.101.0 or newer (use the latest stable release and respect component toolchain files), Python 3 and the native build prerequisites documented by each component.
 
-The current development baseline is Rust 1.100.1 (`20ddd0171`, 2026-11-25). Update the stable toolchain with `rustup update stable` and verify it with `rustc --version`.
+The current development baseline is Rust 1.101.0 (`4fe83d837`, 2026-12-22). Update the stable toolchain with `rustup update stable` and verify it with `rustc --version`.
 
 ### Quick clone (recommended for onboarding)
 
@@ -69,7 +69,7 @@ We deliberately avoid a top-level Cargo workspace: the component manifests own t
 
 Start the review from a trusted checkout of this workspace. In Claude Code, ask the `tokensave-pr-reviewer` agent to review a PR, or run `/tokensave-pr-review tokensave-dev/tokensave-core#175`. In Codex, ask for the review with `$tokensave-pr-review` and the PR reference. Both use the [shared review procedure](.claude/skills/tokensave-pr-review/SKILL.md).
 
-The workspace integration workflow emits **Workspace quality gate** on pull requests and merge queue candidates. It requires the integration, native plugin and benchmark jobs to succeed. After the check has reported on GitHub, require it from GitHub Actions in the workspace target branch ruleset. With no merge queue, use strict status checks so the candidate is current with the target branch. Component repositories enforce their own CI checks on their target branches. Agent recommendations are advisory.
+The workspace integration workflow emits **Workspace quality gate** on pull requests and merge queue candidates. It requires the integration, native plugin, benchmark and Lite grammar jobs to succeed. After the check has reported on GitHub, require it from GitHub Actions in the workspace target branch ruleset. With no merge queue, use strict status checks so the candidate is current with the target branch. Component repositories enforce their own CI checks on their target branches. Agent recommendations are advisory.
 
 ## Contributing
 
