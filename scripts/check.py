@@ -82,7 +82,7 @@ def use_local_dependencies(manifest, dependencies):
     manifest.write_text(contents, encoding="utf-8")
 
 
-def run(build_cli=False):
+def run(build_cli=False, test_mcp=False):
     with tempfile.TemporaryDirectory(prefix="tokensave-integration-") as directory:
         staged = Path(directory).resolve()
         for component in ("core", *LOCAL_DEPENDENCIES):
@@ -106,9 +106,22 @@ def run(build_cli=False):
             subprocess.run(["cargo", "check", "--all-targets", *options], cwd=cwd, check=True)
             if name == "cli" and build_cli:
                 subprocess.run(["cargo", "build", "--bin", "tokensave", *options], cwd=cwd, check=True)
+            if name == "cli" and test_mcp:
+                # The CLI's existing integration tests start the real binary,
+                # index Rust fixtures and query their symbols over MCP stdio.
+                subprocess.run(
+                    [
+                        "cargo", "test", "--profile", "dev", *options,
+                        "--test", "integration", "serve_without_project_test::",
+                    ],
+                    cwd=cwd,
+                    check=True,
+                )
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--build-cli", action="store_true")
-    run(parser.parse_args().build_cli)
+    parser.add_argument("--test-mcp", action="store_true", help="run the CLI's MCP stdio fixture tests")
+    args = parser.parse_args()
+    run(build_cli=args.build_cli, test_mcp=args.test_mcp)

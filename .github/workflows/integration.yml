@@ -14,12 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          submodules: recursive
           persist-credentials: false
+      - name: Check out pinned integration submodules
+        run: bash scripts/checkout-ci-submodules.sh cli core mcp plugins
       - name: Install Rust
         run: rustup toolchain install "$WORKSPACE_RUST_VERSION" --profile minimal
-      - name: Check local dependencies
-        run: python3 scripts/check.py --build-cli
+      - name: Check local dependencies and test MCP over stdio
+        run: python3 scripts/check.py --build-cli --test-mcp
         env:
           RUSTUP_TOOLCHAIN: ${{ env.WORKSPACE_RUST_VERSION }}
       - name: Plugin contract and real CLI smoke tests
@@ -37,8 +38,9 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          submodules: recursive
           persist-credentials: false
+      - name: Check out the pinned plugin submodule
+        run: bash scripts/checkout-ci-submodules.sh plugins
       - name: Native plugin tests (published dependencies)
         working-directory: plugins/claude-code/native
         run: |
@@ -49,8 +51,9 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          submodules: recursive
           persist-credentials: false
+      - name: Check out the pinned benchmarks submodule
+        run: bash scripts/checkout-ci-submodules.sh benchmarks
       - name: Install Rust
         run: rustup toolchain install "$WORKSPACE_RUST_VERSION" --profile minimal
       - name: Benchmark runner tests (published dependencies)
